@@ -1,0 +1,6 @@
+*.env
+.env.*
+*.bak
+outputs/
+php/khisai_config.php
+__pycache__/
