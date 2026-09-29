@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 EXBRIDGE, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+---
+
+同梱データ（khisai_data/）について:
+
+制度の一覧（programs.json）は、内閣府（防災担当）「被災者支援に関する各種制度の概要」（令和8年6月1日現在）の
+表を機械的に取り出したもので、本文は書き換えていません。状況と制度の対応（situations.json）は、同資料の目次の
+対応表を書き写したものです。
+  https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf
+内閣府のウェブサイトのコンテンツには公共データ利用規約（第1.0版）が適用されます。画面と配布物の出典表記
+（「加工あり」を含む）は外さずにお使いください。
+
+本システムの表示は参考情報です。対象になるかどうかや受付状況は、市町村や各制度の問い合わせ先で必ずご確認ください。

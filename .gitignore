@@ -4,3 +4,4 @@
 outputs/
 php/khisai_config.php
 __pycache__/
+store/apps_*.json

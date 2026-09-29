@@ -337,7 +337,7 @@ if ($path === '/check') {
     head_html('選んだ状況で使える支援制度（' . $n . '件）', '選んだ状況で使える国の被災者支援制度の一覧です。', '/', [['状況から探す', '/']]);
     echo '<h1>使える支援制度（' . $n . '件）</h1>';
     rissai_box();
-    if (in_array('oukyu', $sel, true)) echo '<div class="note">応急修理は「都道府県等が、修理業者を通じて実施します」（p.29）。申し込む前に、自分で業者と契約してよいかを市町村に確かめてください。</div>';
+    if (in_array('oukyu', $sel, true)) echo '<div class="note">応急修理は「都道府県等が、修理業者を通じて実施します」（p.29）。自分で先に業者に頼んだ場合について、政府は国会で「既に工事に取りかかっているけれどもまだ支払いに至っていない場合については、契約の変更等が可能であれば応急修理の対象として差し支えない」「既に工事が終了して料金を支払ってしまった場合」は対象にできない、と答えています（2019年11月28日 衆議院 災害対策特別委員会）。<b>業者に払う前に、市町村に相談してください。</b> <a href="https://kokkai.ndl.go.jp/txt/120004339X00420191128/77">会議録</a>・<a href="https://xb4g.com/giin/tracker/rissai-shomei?ref=khisai">国会での議論</a></div>';
     foreach ($by as $k => $ids) { echo '<h2>' . h($SIT[$k]['label']) . '</h2>'; foreach ($ids as $id) card($P[$id]); }
     chat_box($sel, '選んだ状況について質問（例: 準半壊だとどれが使える？ 締め切りは？）');
     echo '<h2>選び直す</h2>'; pick_form($sel);
@@ -353,7 +353,7 @@ if (preg_match('#^/jokyo/([a-z-]+)$#', $path, $m) && isset($SIT[$m[1]])) {
     head_html($title, $desc, '/jokyo/' . $m[1], [[$it['section'], '/'], [$it['label'], '/jokyo/' . $m[1]]], $faq);
     echo '<h1>' . h($it['label']) . '</h1><p class="lead">被災して「' . h($it['label']) . '」とき、国の支援制度は' . count($ids) . '件あります。内閣府の資料の目次の対応表どおりに並べています。</p>';
     if ($it['section'] === '住まい') rissai_box();
-    if ($m[1] === 'oukyu') echo '<div class="note">応急修理は「都道府県等が、修理業者を通じて実施します」（p.29）。申し込む前に、自分で業者と契約してよいかを市町村に確かめてください。</div>';
+    if ($m[1] === 'oukyu') echo '<div class="note">応急修理は「都道府県等が、修理業者を通じて実施します」（p.29）。自分で先に業者に頼んだ場合について、政府は国会で「既に工事に取りかかっているけれどもまだ支払いに至っていない場合については、契約の変更等が可能であれば応急修理の対象として差し支えない」「既に工事が終了して料金を支払ってしまった場合」は対象にできない、と答えています（2019年11月28日 衆議院 災害対策特別委員会）。<b>業者に払う前に、市町村に相談してください。</b> <a href="https://kokkai.ndl.go.jp/txt/120004339X00420191128/77">会議録</a>・<a href="https://xb4g.com/giin/tracker/rissai-shomei?ref=khisai">国会での議論</a></div>';
     foreach ($ids as $id) card($P[$id]);
     chat_box([$m[1]], '「' . $it['label'] . '」について質問');
     echo '<h2>ほかの状況</h2><div class="chips">'; foreach ($SIT as $k => $o) if ($k !== $m[1]) echo '<a href="' . h(u('/jokyo/' . $k)) . '">' . h($o['label']) . '</a>'; echo '</div>';
