@@ -138,7 +138,12 @@ function foot_html() {
        . '<p><a class="btn ghost" href="https://exbridge.jp/contact.php?ref=khisai">相談する（無料）</a></p></div>';
     echo '</div></main><footer><div class="wrap">Kurage 被災者支援ナビ（khisai）｜株式会社エクスブリッジ（名古屋）｜<a href="' . h(u('/about')) . '">このサイトについて</a>｜<a href="' . h(u('/llms.txt')) . '">llms.txt</a></div></footer>';
     // 再販パートナー募集の枠（中身は kurage_web/partner-bar.js）。当社の公開先でだけ読む（配布版を置いたサイトからは当社へ通信しない）
-    if (($_SERVER['HTTP_HOST'] ?? '') === 'kurage.exbridge.jp') echo '<script src="https://kurage.exbridge.jp/partner-bar.js" defer></script>';
+    if (($_SERVER['HTTP_HOST'] ?? '') === 'kurage.exbridge.jp') {
+        // 店の商品ページへのリンクを HTML に直接（2026-11-01）。partner-bar.js は JS なので、ChatGPT や検索エンジンの巡回には見えない。
+        // ChatGPT から人が来る kurage のシステムで、店にリンクしていなかったのはここだけだった
+        echo '<div class="wrap" style="padding:0 0 18px;font-size:13px"><a href="https://kappstore.exbridge.jp/app.php?id=a2ddb1f2961a74d8#ref=khisai-foot">このシステムを自社のサイトに置く（Kurage App Store・税込55,000円）</a></div>';
+        echo '<script src="https://kurage.exbridge.jp/partner-bar.js" defer></script>';
+    }
     echo '</body></html>';
 }
 
