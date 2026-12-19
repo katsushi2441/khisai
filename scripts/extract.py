@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """内閣府「被災者支援に関する各種制度の概要」（PDF）から、制度ごとの表を機械的に取り出す。
 
-  /home/kojima/work/kfacilities/.venv/bin/python scripts/extract.py   # pdfplumber が入っている venv で動かす
+  .venv/bin/python scripts/extract.py   # pdfplumber が入っている venv で動かす
 
 出力: php/khisai_data/programs.json
 **本文は書き換えない。** 各欄は PDF の表のセルの文字をそのまま入れる（改行と空白だけ詰める）。
