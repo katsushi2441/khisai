@@ -144,7 +144,7 @@ function foot_html() {
     if (($_SERVER['HTTP_HOST'] ?? '') === 'kurage.exbridge.jp') {
         // 店の商品ページへのリンクを HTML に直接（2026-11-01）。partner-bar.js は JS なので、ChatGPT や検索エンジンの巡回には見えない。
         // ChatGPT から人が来る kurage のシステムで、店にリンクしていなかったのはここだけだった
-        echo '<div class="wrap" style="padding:0 0 18px;font-size:13px"><a href="https://kappstore.exbridge.jp/app.php?id=a2ddb1f2961a74d8#ref=khisai-foot">このシステムを自社のサイトに置く（Kurage App Store・税込55,000円）</a></div>';
+        echo '<div class="wrap" style="padding:0 0 18px;font-size:13px"><a href="https://kappstore.exbridge.jp/app.php?id=a2ddb1f2961a74d8#ref=khisai-foot">このシステムを自社のサイトに置く（Kurage App Store・税込110,000円）</a></div>';
         echo '<script src="https://kurage.exbridge.jp/partner-bar.js" defer></script>';
     }
     echo '</body></html>';
